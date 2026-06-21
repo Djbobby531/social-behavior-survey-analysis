@@ -1,0 +1,151 @@
+participant_id,Q01_age,Q02_gender,Q03_education,Q04_employment,Q05_location,Q06_platform,Q07_daily_hours,Q08_years_usage,Q09_purpose,Q10_device,Q11_depression,Q12_anxiety_sm,Q13_life_satisf,Q14_sleep_quality,Q15_social_compare,Q16_privacy_concern,Q17_info_sharing,Q18_privacy_review,Q19_fomo,Q20_social_valid,Q21_online_relation,Q22_cyberbullying,Q23_online_confid,Q24_impact_coded,Q25_ideal_hours
+1,19,Male,Master's,Student,Urban,Facebook,6.0,8,Social Connection,Smartphone,4,4,5,2,4,3,4,No,3,2,4,No,2,Negative,3.7
+2,31,Male,High School,Unemployed,Rural,Facebook,2.4,15,Entertainment,Smartphone,2,2,7,4,2,4,3,No,3,2,3,Yes,2,Positive,1.5
+3,29,Female,Bachelor's,Full-time,Rural,TikTok,6.0,15,News/Info,Smartphone,4,3,6,1,4,3,3,Yes,3,5,3,No,3,Negative,3.6
+4,25,Female,Bachelor's,Full-time,Suburban,Instagram,4.1,10,Shopping,Tablet,1,4,6,2,3,3,3,Sometimes,3,4,3,No,3,Negative,2.0
+5,25,Female,Some College,Full-time,Urban,LinkedIn,6.7,13,Entertainment,Tablet,5,3,6,1,4,2,4,No,3,3,3,No,2,Mixed,4.5
+6,33,Female,Some College,Full-time,Suburban,TikTok,0.9,15,Social Connection,Smartphone,2,1,8,4,2,2,4,Yes,3,2,3,No,1,Mixed,0.0
+7,19,Male,Bachelor's,Unemployed,Suburban,Instagram,6.6,8,Social Connection,Smartphone,3,3,7,1,3,4,2,No,4,3,3,Yes,3,Positive,4.4
+8,30,Female,PhD,Part-time,Urban,TikTok,3.6,15,Entertainment,Smartphone,3,3,6,3,2,4,2,Sometimes,3,1,2,No,3,Mixed,2.5
+9,21,Male,Bachelor's,Full-time,Suburban,Facebook,4.1,8,Social Connection,Smartphone,2,3,7,3,4,3,2,Sometimes,1,3,3,Yes,2,Mixed,2.1
+10,19,Male,Master's,Full-time,Urban,Twitter/X,6.0,4,Entertainment,Smartphone,4,2,5,2,3,3,2,No,3,4,2,Yes,3,Negative,5.2
+11,27,Male,Master's,Other,Urban,Facebook,5.6,14,News/Info,Smartphone,3,2,6,3,3,4,2,Yes,4,4,4,Yes,4,Mixed,4.5
+12,35,Female,Bachelor's,Full-time,Suburban,Facebook,1.5,15,News/Info,Smartphone,1,1,8,3,2,2,1,Sometimes,2,2,3,No,2,Negative,0.1
+13,31,Female,Master's,Unemployed,Urban,Instagram,0.6,15,News/Info,Smartphone,1,1,7,4,2,3,2,Sometimes,1,2,2,No,2,Positive,0.0
+14,31,Male,High School,Student,Urban,LinkedIn,2.9,15,Social Connection,Smartphone,2,1,8,4,1,2,3,No,3,3,3,No,4,Negative,1.6
+15,30,Female,Some College,Part-time,Suburban,TikTok,1.9,15,Entertainment,Smartphone,2,1,9,3,3,3,2,No,1,2,2,Yes,2,Positive,0.0
+16,32,Male,Master's,Full-time,Rural,Twitter/X,2.2,15,News/Info,Smartphone,2,1,8,3,2,4,4,No,3,2,2,Yes,2,Mixed,1.2
+17,27,Female,Master's,Student,Suburban,Instagram,3.8,13,News/Info,Smartphone,3,3,7,4,2,3,2,No,2,1,4,No,4,Neutral,1.8
+18,20,Female,Some College,Full-time,Suburban,Snapchat,3.1,7,Social Connection,Smartphone,2,3,8,4,3,3,3,Yes,2,2,3,Yes,3,Mixed,2.5
+19,33,Male,Bachelor's,Full-time,Rural,Instagram,0.5,15,Professional,Smartphone,2,1,9,3,2,2,2,Yes,2,2,2,No,3,Negative,0.0
+20,26,Male,Bachelor's,Student,Urban,Instagram,4.8,13,Entertainment,Smartphone,3,2,6,3,2,3,3,Yes,2,2,3,Unsure,3,Negative,2.7
+21,27,Female,Master's,Full-time,Urban,TikTok,3.2,14,Professional,Smartphone,4,2,6,2,4,3,3,Sometimes,2,3,4,No,3,Neutral,1.9
+22,24,Male,Bachelor's,Part-time,Urban,Instagram,1.0,9,Entertainment,Laptop,1,1,9,5,2,4,3,Yes,1,2,3,Unsure,3,Negative,0.0
+23,21,Male,Bachelor's,Student,Urban,Instagram,6.4,7,Entertainment,Smartphone,4,2,6,3,3,4,3,Yes,4,4,2,Yes,4,Positive,4.1
+24,34,Male,Bachelor's,Full-time,Suburban,Twitter/X,2.6,15,Social Connection,Laptop,3,1,7,4,3,4,3,No,1,3,3,Yes,4,Negative,0.5
+25,32,Non-binary,Bachelor's,Full-time,Urban,TikTok,1.7,15,Entertainment,Tablet,1,1,8,4,2,4,2,Yes,1,1,2,No,2,Negative,0.4
+26,29,Female,Bachelor's,Student,Suburban,LinkedIn,1.6,13,Entertainment,Smartphone,3,1,8,3,2,5,2,Yes,2,1,4,No,3,Negative,0.1
+27,25,Female,Master's,Unemployed,Urban,TikTok,5.5,9,Entertainment,Smartphone,4,3,6,3,3,2,3,No,3,3,3,No,3,Positive,3.4
+28,32,Male,Bachelor's,Part-time,Urban,Facebook,3.2,15,Social Connection,Smartphone,3,3,8,3,3,3,4,No,2,3,1,Yes,3,Negative,2.1
+29,27,Non-binary,Some College,Student,Rural,TikTok,7.2,14,News/Info,Tablet,4,2,4,2,4,2,3,No,2,3,4,No,3,Negative,5.1
+30,25,Female,Some College,Other,Urban,Twitter/X,4.9,12,Entertainment,Smartphone,3,3,7,3,3,2,3,Sometimes,2,2,5,No,4,Positive,3.7
+31,26,Female,Bachelor's,Part-time,Urban,Twitter/X,4.7,15,Social Connection,Tablet,3,3,6,2,2,2,4,Yes,3,1,4,No,3,Positive,2.6
+32,22,Female,Master's,Student,Urban,TikTok,4.8,5,News/Info,Smartphone,3,3,6,2,3,3,4,Sometimes,3,4,4,Yes,2,Negative,4.1
+33,19,Male,Some College,Part-time,Suburban,Snapchat,6.9,7,Entertainment,Smartphone,5,3,7,1,3,2,3,Sometimes,3,4,3,Unsure,4,Mixed,6.3
+34,27,Male,High School,Student,Suburban,TikTok,4.8,15,Entertainment,Smartphone,3,2,7,2,2,2,1,Sometimes,4,3,4,Yes,5,Negative,2.3
+35,33,Female,Bachelor's,Other,Suburban,Instagram,4.2,15,Professional,Smartphone,2,2,7,2,1,3,3,No,2,3,2,No,4,Mixed,2.0
+36,19,Female,Some College,Full-time,Urban,Twitter/X,5.0,5,News/Info,Smartphone,4,3,6,3,3,3,1,No,2,3,3,No,4,Mixed,2.7
+37,33,Male,Master's,Full-time,Urban,Facebook,1.9,15,Social Connection,Smartphone,2,3,8,5,1,4,3,No,3,2,2,No,3,Negative,0.0
+38,32,Male,Bachelor's,Student,Suburban,Instagram,2.0,15,News/Info,Smartphone,2,1,8,5,2,4,2,No,2,2,2,No,1,Mixed,0.6
+39,22,Female,Some College,Part-time,Suburban,TikTok,6.2,9,Entertainment,Laptop,4,3,6,1,3,2,4,Yes,3,3,3,Unsure,2,Mixed,5.1
+40,29,Male,Master's,Student,Suburban,LinkedIn,5.5,15,Entertainment,Smartphone,3,4,6,3,4,5,2,Sometimes,3,5,4,Yes,3,Negative,4.7
+41,20,Female,Some College,Student,Suburban,Facebook,4.9,10,News/Info,Smartphone,2,3,6,4,2,3,2,No,4,3,4,Yes,3,Positive,3.4
+42,31,Female,Some College,Student,Suburban,Snapchat,2.3,15,Entertainment,Smartphone,1,2,8,3,2,1,2,Sometimes,3,2,3,No,2,Positive,1.4
+43,30,Female,Some College,Part-time,Urban,TikTok,3.6,15,News/Info,Laptop,1,2,6,3,2,2,2,No,2,3,2,No,3,Neutral,1.2
+44,24,Male,Some College,Student,Urban,Twitter/X,4.2,11,Social Connection,Smartphone,3,2,6,1,3,1,2,Yes,3,2,3,Yes,4,Mixed,3.7
+45,19,Female,High School,Unemployed,Suburban,TikTok,7.1,9,News/Info,Laptop,4,2,6,2,4,2,3,No,4,4,3,Yes,2,Neutral,6.3
+46,35,Female,High School,Full-time,Urban,LinkedIn,0.5,15,Social Connection,Smartphone,1,1,8,3,1,2,4,No,1,1,3,No,2,Neutral,0.0
+47,26,Female,Some College,Student,Suburban,TikTok,3.0,13,Entertainment,Smartphone,1,3,7,3,3,2,3,No,2,3,4,Yes,4,Positive,2.1
+48,34,Male,High School,Student,Suburban,Facebook,1.1,15,Entertainment,Smartphone,1,1,8,3,1,4,3,No,2,3,3,Yes,2,Mixed,0.1
+49,30,Male,Bachelor's,Student,Suburban,TikTok,0.5,15,Entertainment,Smartphone,2,1,9,4,2,3,3,Yes,2,2,2,Unsure,3,Negative,0.0
+50,32,Male,Bachelor's,Full-time,Rural,Twitter/X,1.4,15,News/Info,Laptop,1,1,8,4,2,4,3,No,3,2,1,No,2,Mixed,0.2
+51,31,Female,Bachelor's,Part-time,Suburban,Facebook,1.7,15,Entertainment,Smartphone,2,1,9,3,2,2,2,No,2,2,1,Unsure,3,Positive,0.0
+52,21,Male,Bachelor's,Student,Rural,TikTok,5.0,9,Entertainment,Smartphone,2,3,7,2,4,2,1,Sometimes,3,3,4,Unsure,4,Negative,2.7
+53,24,Male,Bachelor's,Part-time,Suburban,LinkedIn,6.1,10,Entertainment,Desktop,4,3,5,1,3,3,3,Yes,4,3,3,Yes,4,Mixed,4.4
+54,26,Male,Master's,Student,Rural,TikTok,3.8,12,Entertainment,Desktop,2,3,8,3,1,4,3,No,2,2,2,No,4,Mixed,1.9
+55,26,Female,Master's,Part-time,Urban,Twitter/X,2.7,14,News/Info,Laptop,2,2,7,3,1,2,2,No,3,3,4,No,2,Mixed,1.5
+56,18,Male,High School,Unemployed,Suburban,TikTok,5.9,5,Entertainment,Smartphone,5,3,6,1,4,2,3,No,3,3,4,No,4,Negative,5.1
+57,27,Non-binary,Some College,Part-time,Suburban,TikTok,5.4,14,Shopping,Smartphone,4,3,6,3,3,3,2,No,2,2,3,Yes,3,Negative,4.3
+58,20,Female,Some College,Full-time,Urban,TikTok,4.2,7,Entertainment,Laptop,2,4,6,3,3,2,4,No,2,2,3,Yes,3,Neutral,1.8
+59,31,Male,Some College,Part-time,Urban,Instagram,1.7,15,Social Connection,Smartphone,1,1,9,3,1,2,3,Sometimes,3,3,3,Yes,3,Negative,0.0
+60,30,Female,Bachelor's,Student,Rural,Instagram,4.0,15,Social Connection,Smartphone,2,2,6,3,3,3,3,No,2,3,3,No,3,Negative,2.9
+61,34,Male,Bachelor's,Student,Suburban,Twitter/X,1.9,15,Entertainment,Laptop,2,3,8,4,1,3,3,No,3,2,4,Unsure,3,Negative,0.5
+62,31,Non-binary,High School,Student,Urban,Twitter/X,3.8,15,Professional,Smartphone,2,3,7,3,3,2,2,Yes,2,2,3,No,2,Negative,1.6
+63,24,Female,Bachelor's,Full-time,Urban,Twitter/X,4.6,10,Shopping,Smartphone,2,2,6,3,5,4,3,No,3,3,4,No,2,Negative,2.8
+64,35,Female,Bachelor's,Full-time,Urban,Instagram,3.0,15,Professional,Desktop,3,2,8,4,2,4,1,No,4,2,4,Unsure,3,Negative,1.4
+65,25,Male,Some College,Full-time,Urban,TikTok,2.9,12,Entertainment,Smartphone,2,3,8,2,3,2,1,Yes,1,2,2,No,3,Mixed,0.6
+66,23,Female,Master's,Part-time,Rural,Instagram,4.8,10,Entertainment,Smartphone,5,3,8,3,2,3,3,No,1,3,4,Yes,4,Neutral,3.0
+67,34,Female,High School,Student,Urban,Facebook,1.9,15,Social Connection,Smartphone,2,2,10,4,1,2,2,No,3,3,3,Unsure,3,Neutral,0.1
+68,24,Non-binary,Master's,Full-time,Urban,LinkedIn,2.9,12,Entertainment,Smartphone,3,2,7,3,2,4,3,Sometimes,2,2,1,No,2,Negative,2.0
+69,19,Female,High School,Student,Suburban,Instagram,3.6,4,News/Info,Smartphone,3,2,7,3,2,2,4,No,2,2,1,Yes,4,Negative,2.9
+70,26,Female,Master's,Student,Urban,Twitter/X,5.1,12,Social Connection,Laptop,4,3,6,2,2,4,4,No,2,3,2,No,3,Mixed,2.7
+71,32,Male,Master's,Full-time,Urban,Instagram,2.2,15,Social Connection,Laptop,1,2,7,4,3,4,1,No,2,3,3,Unsure,3,Mixed,0.5
+72,21,Male,PhD,Other,Suburban,Instagram,3.9,8,News/Info,Smartphone,2,2,7,3,3,5,2,Yes,2,1,3,Yes,3,Negative,2.6
+73,26,Female,Master's,Full-time,Suburban,Instagram,4.0,13,News/Info,Smartphone,3,3,6,1,3,5,3,Yes,2,3,3,No,4,Mixed,2.3
+74,20,Male,Master's,Student,Rural,Instagram,7.1,5,Entertainment,Laptop,4,3,5,3,3,3,5,No,4,2,5,Yes,3,Mixed,6.5
+75,30,Male,Bachelor's,Full-time,Suburban,Twitter/X,0.5,15,Entertainment,Smartphone,1,2,9,2,1,3,3,Sometimes,1,1,2,Yes,2,Mixed,0.0
+76,26,Female,Master's,Student,Suburban,LinkedIn,2.0,13,Social Connection,Smartphone,1,4,7,3,3,4,3,Yes,1,2,3,Yes,3,Mixed,1.1
+77,23,Female,Some College,Part-time,Suburban,Instagram,3.5,7,Social Connection,Smartphone,1,1,8,4,2,3,2,No,2,2,3,No,2,Positive,1.4
+78,22,Male,Bachelor's,Full-time,Rural,TikTok,7.1,6,Entertainment,Smartphone,3,4,5,2,4,3,2,Sometimes,2,3,3,Unsure,4,Negative,5.5
+79,28,Female,Bachelor's,Student,Suburban,Facebook,4.0,15,Social Connection,Smartphone,1,2,9,2,2,2,3,Sometimes,2,3,3,Yes,4,Negative,2.9
+80,30,Male,Master's,Student,Rural,Snapchat,4.3,15,News/Info,Smartphone,3,3,6,2,2,4,2,No,3,2,2,No,3,Positive,3.7
+81,34,Female,Bachelor's,Student,Suburban,Twitter/X,0.6,15,News/Info,Smartphone,2,1,9,5,1,2,2,No,1,1,4,Yes,3,Mixed,0.0
+82,25,Male,Bachelor's,Other,Rural,Instagram,2.8,12,Social Connection,Smartphone,2,3,7,2,1,3,2,No,2,3,2,Yes,1,Mixed,1.9
+83,20,Female,Bachelor's,Full-time,Urban,Twitter/X,6.2,7,Entertainment,Smartphone,2,4,7,3,3,2,4,Sometimes,3,4,5,No,3,Positive,5.6
+84,32,Female,Some College,Part-time,Suburban,TikTok,2.8,15,Entertainment,Smartphone,2,2,8,3,2,2,2,Yes,2,3,3,No,3,Mixed,0.8
+85,29,Female,Some College,Full-time,Urban,Snapchat,4.2,14,Social Connection,Smartphone,2,3,7,2,2,3,1,Sometimes,3,1,4,No,2,Mixed,3.0
+86,30,Male,Bachelor's,Full-time,Suburban,TikTok,2.9,15,Entertainment,Smartphone,4,1,7,3,2,3,3,Yes,3,2,3,No,4,Mixed,1.6
+87,19,Female,Bachelor's,Student,Suburban,Twitter/X,6.2,4,Social Connection,Smartphone,2,4,6,2,3,3,2,Sometimes,3,4,3,No,3,Negative,5.2
+88,23,Male,Some College,Unemployed,Rural,Instagram,5.0,10,Social Connection,Smartphone,3,3,6,3,1,4,3,Yes,3,2,3,Yes,3,Mixed,2.8
+89,31,Male,Bachelor's,Student,Rural,TikTok,4.0,15,Entertainment,Smartphone,4,3,8,4,2,3,2,Yes,2,3,3,Yes,3,Negative,2.9
+90,32,Female,Bachelor's,Full-time,Urban,LinkedIn,3.8,15,Entertainment,Smartphone,3,2,8,2,3,3,2,Yes,3,2,3,Unsure,2,Negative,2.9
+91,25,Male,Bachelor's,Full-time,Suburban,Twitter/X,2.1,8,Entertainment,Tablet,2,1,8,3,2,2,3,No,3,3,2,No,2,Positive,1.0
+92,32,Female,Bachelor's,Full-time,Suburban,TikTok,0.5,15,Professional,Smartphone,1,2,7,3,1,2,1,No,2,3,3,Unsure,3,Mixed,0.0
+93,33,Female,Bachelor's,Unemployed,Urban,LinkedIn,3.9,15,Social Connection,Laptop,3,2,6,4,3,4,2,Yes,1,1,3,Unsure,1,Mixed,2.8
+94,24,Male,Some College,Student,Urban,LinkedIn,6.3,10,Entertainment,Desktop,4,3,6,1,4,2,3,No,4,5,5,No,3,Negative,5.6
+95,34,Non-binary,Master's,Full-time,Urban,TikTok,0.8,15,Professional,Smartphone,1,2,10,5,2,3,2,No,2,1,3,Unsure,2,Negative,0.0
+96,23,Male,Master's,Full-time,Suburban,TikTok,2.2,10,Social Connection,Smartphone,3,1,9,3,2,4,1,Sometimes,2,3,4,No,4,Mixed,0.9
+97,22,Female,Bachelor's,Full-time,Suburban,TikTok,5.2,9,Social Connection,Laptop,2,4,5,2,3,3,3,Sometimes,4,4,3,Yes,4,Mixed,2.9
+98,30,Male,Bachelor's,Student,Rural,Twitter/X,4.5,15,Professional,Smartphone,3,3,7,2,2,2,3,No,2,2,3,Yes,3,Negative,3.9
+99,29,Non-binary,Bachelor's,Student,Suburban,TikTok,5.9,15,Entertainment,Smartphone,3,3,7,2,4,3,3,Yes,2,3,2,Yes,4,Neutral,5.0
+100,20,Male,Master's,Student,Rural,Instagram,6.3,6,Entertainment,Smartphone,3,2,5,1,3,4,1,No,3,3,3,Yes,3,Mixed,4.0
+101,32,Male,Bachelor's,Student,Urban,LinkedIn,2.2,15,Social Connection,Smartphone,2,2,8,4,2,2,3,Sometimes,1,2,3,No,3,Neutral,0.0
+102,21,Male,Master's,Full-time,Suburban,LinkedIn,4.0,6,Entertainment,Smartphone,2,1,7,2,3,2,1,Yes,2,3,4,No,2,Neutral,2.1
+103,32,Prefer not to say,Bachelor's,Full-time,Urban,Facebook,2.7,15,Social Connection,Desktop,1,3,7,2,3,4,3,No,3,3,3,No,4,Neutral,1.7
+104,18,Female,Bachelor's,Full-time,Suburban,Snapchat,5.6,5,Entertainment,Tablet,3,2,5,2,3,3,2,Sometimes,2,3,4,No,3,Mixed,4.3
+105,32,Female,Some College,Full-time,Suburban,Facebook,1.3,15,Entertainment,Smartphone,1,2,8,2,2,2,1,Sometimes,1,2,3,Yes,2,Mixed,0.4
+106,32,Female,Bachelor's,Full-time,Rural,Facebook,5.6,15,Entertainment,Smartphone,3,3,6,2,4,2,2,No,2,4,4,No,3,Positive,4.8
+107,32,Female,Some College,Student,Suburban,Facebook,5.2,15,Social Connection,Smartphone,2,4,6,2,2,2,3,No,3,3,3,No,3,Negative,3.9
+108,29,Female,Bachelor's,Full-time,Urban,TikTok,5.0,15,Entertainment,Tablet,3,3,6,2,2,3,2,No,3,3,5,Yes,3,Mixed,3.3
+109,26,Male,Master's,Student,Urban,TikTok,2.8,13,Entertainment,Smartphone,1,2,7,5,3,4,3,Sometimes,3,2,3,No,3,Negative,1.6
+110,30,Female,Some College,Student,Urban,Instagram,4.4,15,Professional,Tablet,2,2,7,3,3,2,2,Yes,3,2,2,No,3,Mixed,2.7
+111,22,Female,Bachelor's,Full-time,Urban,Twitter/X,6.0,9,Entertainment,Laptop,3,4,6,3,2,3,4,Yes,4,3,2,Yes,4,Positive,4.9
+112,32,Male,High School,Full-time,Suburban,Instagram,3.3,15,Entertainment,Smartphone,3,3,7,2,2,3,3,No,2,2,5,No,3,Negative,2.1
+113,28,Male,Bachelor's,Student,Suburban,Instagram,5.4,14,Entertainment,Smartphone,3,3,6,2,4,1,2,Yes,3,3,4,No,3,Negative,3.3
+114,26,Female,High School,Full-time,Suburban,Twitter/X,5.0,14,Entertainment,Laptop,3,3,7,3,3,3,2,No,2,4,3,No,3,Negative,2.7
+115,27,Male,Master's,Full-time,Rural,TikTok,4.9,15,Entertainment,Smartphone,3,2,5,2,2,3,1,No,3,3,4,Yes,3,Positive,3.8
+116,28,Non-binary,Some College,Full-time,Suburban,Instagram,4.5,14,Social Connection,Smartphone,1,3,7,4,4,3,3,Sometimes,2,4,4,No,4,Positive,2.9
+117,18,Male,PhD,Full-time,Suburban,Facebook,6.5,6,Entertainment,Tablet,3,2,6,1,3,4,3,Sometimes,4,4,5,No,5,Mixed,5.4
+118,20,Male,Master's,Full-time,Urban,LinkedIn,3.0,9,Professional,Smartphone,4,3,8,3,2,4,1,No,3,2,2,Yes,4,Negative,2.4
+119,22,Female,Bachelor's,Student,Urban,Instagram,5.2,11,Professional,Smartphone,3,3,7,2,3,3,2,Sometimes,3,2,3,No,4,Positive,3.2
+120,20,Male,Master's,Part-time,Suburban,Instagram,4.8,8,Entertainment,Smartphone,3,5,5,3,3,2,2,No,3,4,3,No,5,Positive,4.0
+121,25,Male,Master's,Full-time,Rural,TikTok,2.6,14,Entertainment,Smartphone,2,1,6,3,2,3,3,No,2,2,1,No,3,Negative,1.2
+122,30,Female,Master's,Full-time,Urban,Facebook,5.5,14,Entertainment,Desktop,4,3,6,2,4,4,1,Yes,1,3,4,Yes,4,Positive,4.0
+123,29,Female,Some College,Full-time,Suburban,Facebook,5.8,15,Social Connection,Smartphone,2,4,6,2,3,2,2,Sometimes,3,3,3,No,4,Mixed,4.9
+124,26,Male,Bachelor's,Full-time,Suburban,Instagram,6.0,12,Entertainment,Smartphone,2,4,6,2,4,3,4,Sometimes,3,2,4,Yes,3,Mixed,5.3
+125,33,Male,High School,Full-time,Urban,Facebook,2.8,15,Professional,Smartphone,2,2,7,4,2,3,3,Sometimes,2,1,5,Yes,2,Negative,1.6
+126,28,Female,Bachelor's,Full-time,Urban,Instagram,5.5,14,News/Info,Desktop,3,3,7,3,3,4,2,Sometimes,4,3,3,Yes,3,Negative,3.1
+127,19,Prefer not to say,Some College,Part-time,Rural,TikTok,5.8,6,News/Info,Smartphone,4,3,7,2,3,2,2,Sometimes,3,2,3,Unsure,4,Positive,4.1
+128,31,Female,Bachelor's,Unemployed,Suburban,Snapchat,3.2,15,Social Connection,Laptop,2,2,8,3,2,2,3,Yes,1,5,3,No,3,Negative,1.9
+129,28,Male,Bachelor's,Full-time,Urban,Instagram,2.1,15,Shopping,Smartphone,1,1,8,4,2,3,1,Sometimes,2,1,4,No,3,Mixed,1.5
+130,29,Male,Bachelor's,Full-time,Rural,Instagram,4.0,15,Entertainment,Laptop,2,2,5,3,3,3,1,No,3,2,3,No,4,Negative,2.3
+131,28,Male,Bachelor's,Part-time,Urban,TikTok,3.7,15,Social Connection,Desktop,1,1,8,3,2,2,2,No,3,3,3,Unsure,4,Mixed,3.0
+132,27,Male,Master's,Student,Rural,Twitter/X,2.1,14,Entertainment,Laptop,2,2,9,4,1,4,3,No,2,3,4,No,3,Negative,0.5
+133,19,Female,Master's,Part-time,Urban,LinkedIn,5.7,6,Professional,Tablet,3,3,7,4,3,4,2,No,4,3,3,Unsure,3,Negative,3.7
+134,28,Male,Bachelor's,Full-time,Suburban,Snapchat,3.5,15,Social Connection,Smartphone,2,2,7,2,2,3,3,No,2,3,1,No,4,Negative,2.2
+135,32,Female,Bachelor's,Student,Urban,Instagram,5.2,15,News/Info,Laptop,4,2,7,3,3,1,4,Yes,3,1,2,Yes,4,Negative,4.1
+136,23,Female,Master's,Student,Urban,Instagram,6.1,12,Entertainment,Smartphone,4,4,7,1,5,3,4,Yes,4,3,4,No,2,Neutral,5.5
+137,28,Female,Some College,Part-time,Rural,Facebook,3.7,15,Shopping,Smartphone,2,3,8,3,2,4,2,No,1,2,3,No,3,Positive,3.2
+138,18,Male,Some College,Student,Urban,Instagram,6.3,6,Social Connection,Laptop,2,3,5,4,4,2,3,Sometimes,3,2,3,No,4,Mixed,4.9
+139,24,Female,High School,Student,Urban,LinkedIn,4.7,9,Social Connection,Desktop,3,3,6,3,4,1,4,No,2,3,3,Unsure,4,Mixed,2.4
+140,25,Female,Bachelor's,Student,Urban,Twitter/X,4.1,12,Shopping,Smartphone,3,1,7,3,3,4,1,No,2,1,3,No,4,Negative,3.1
+141,35,Female,Bachelor's,Student,Suburban,Instagram,0.5,15,Entertainment,Smartphone,1,1,9,3,3,3,3,No,1,1,3,Unsure,3,Negative,0.0
+142,21,Male,Master's,Student,Suburban,Facebook,5.1,9,Entertainment,Smartphone,4,2,6,3,3,4,2,No,3,2,2,No,4,Negative,3.2
+143,22,Male,Bachelor's,Full-time,Rural,Instagram,4.0,9,Social Connection,Smartphone,2,3,7,3,3,3,3,Yes,4,2,2,Yes,3,Negative,3.4
+144,25,Non-binary,Bachelor's,Student,Urban,TikTok,2.6,13,Entertainment,Smartphone,4,2,8,3,1,3,2,Sometimes,1,2,3,No,2,Mixed,1.8
+145,35,Male,Master's,Part-time,Urban,Twitter/X,2.7,15,Entertainment,Smartphone,1,3,8,3,2,4,2,Yes,1,2,3,Yes,3,Negative,1.5
+146,33,Male,Master's,Part-time,Urban,TikTok,3.0,15,Entertainment,Smartphone,3,2,8,3,2,4,2,Sometimes,1,3,3,No,3,Neutral,1.2
+147,18,Female,Some College,Full-time,Suburban,Twitter/X,3.5,5,Entertainment,Smartphone,1,3,7,3,3,4,3,Sometimes,4,3,2,Yes,3,Mixed,2.1
+148,22,Female,Bachelor's,Student,Rural,Twitter/X,4.9,8,Professional,Laptop,2,3,8,2,3,4,3,No,2,4,3,No,2,Negative,2.9
+149,32,Non-binary,Bachelor's,Full-time,Suburban,Snapchat,4.1,15,Social Connection,Smartphone,4,3,6,2,4,2,2,Sometimes,3,3,4,No,3,Mixed,1.9
+150,19,Male,Some College,Student,Suburban,Snapchat,7.2,2,Entertainment,Tablet,4,3,5,2,4,3,3,No,3,4,4,Yes,4,Negative,5.2
